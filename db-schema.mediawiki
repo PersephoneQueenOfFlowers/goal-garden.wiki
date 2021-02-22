@@ -1,19 +1,18 @@
 { user: {
+    id: integer,
     firstName: string,
     email: string,
     password: string,
-   goalIds: array
   },
-   goals: [
-        {  GoalID: integer,
+   goals: {  
+           UserID: integer,
            body: string, 
            title: string,
            createdAt: timeStamp,
            expirationDate: timeStamp, {null, ok}
            avatar: base64,
            checkInterval: integer 
-        }        
-   ],
+   },
    journals: {
       createdAt: dateTime,
       expiration: dateTime, 
