@@ -3,7 +3,7 @@ Goal Garden is a personal goal-setting and tracking app.
 1. Hosting on Heroku (02/05/2021)
 2. New account creation, login (02/05/2021)
     * Users can sign up, log in, and log out  
-3. Home page / Show page 
+3. Home page 
     * Users can create a goal list.
     * Current goals are listed as clickable navigation. When goal is in arrears, watering can notification pops up next to list item. 
     * home page shows a garden with individual goals represented as plants / flowers in varying stages of growth 
@@ -11,6 +11,7 @@ Goal Garden is a personal goal-setting and tracking app.
     * users can click on a destroy button from home page links
     * there is a small grouping of the individual goals together represented as botanicals
     * header banner with message and in-arrears goal on banner. 
+    * each goal should have a botanical avatar. 
 4. Show page for individual goals
     * Logged in users can see, destroy, update
     * show page includes animated image of goal as represented as botanical.
