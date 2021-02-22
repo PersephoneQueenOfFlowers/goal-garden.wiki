@@ -1,9 +1,5 @@
 Welcome to the goal-garden wiki!
 
-# background and overview.
-The goal garden is a curated space for help with personal goal accountability and tracking. 
-The application will provide areas for goal progress visualization, journalling, and accountability. 
-
 # technologies and technical challenges
 Mongo, Express, React, and Node will be used to complete tech stack. 
 Some technical challenges will include visualization of goals as developing animated botanicals, 
