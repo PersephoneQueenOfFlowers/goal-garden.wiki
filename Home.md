@@ -4,7 +4,7 @@ Welcome to the goal-garden wiki!
  
 
 #goal-garden Design Documents
-
+# [Technologies and Challenges](https://github.com/TheSethness/goal-garden/wiki/Technologies-and-Technical-Challenges)
 # [goal-garden Live!!](#)
 * [MVP list](https://github.com/TheSethness/goal-garden/wiki/MVP-List)
 * [schema](https://github.com/TheSethness/goal-garden/wiki/db-schema)
