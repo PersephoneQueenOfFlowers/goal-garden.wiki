@@ -15,7 +15,7 @@ Goal Garden is a personal goal-setting and tracking app.
 4. Show page for individual goals
     * Logged in users can see, destroy, update
     * show page includes animated image of goal as represented as botanical.
-    * 
+    * journalling happens here.
 5. journalling (02/04/2021)
     * journalling happens on successful or failed steps. 
     * journalling happens as a list on the individual goal page, and viewable with date next to each entry and add-new form at top / bottom
