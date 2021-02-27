@@ -1,4 +1,4 @@
-# technologies and technical challenges
+
 Mongo, Express, React, and Node will be used to complete tech stack. 
 Some technical challenges will include visualization of goals as developing animated botanicals, 
 and goal tracking and notification both on home page goal list and in individual goal show pages. 
