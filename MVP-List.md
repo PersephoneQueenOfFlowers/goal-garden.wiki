@@ -5,7 +5,7 @@ Goal Garden is a personal goal-setting and tracking app.
  * Users can sign up, log in, and log out  
 3. Landing Page 
  * Hero with blooming flower, graphics, title 
- * modal with sample goals list to which journals can be added to individual goals. 
+ * sample goals list that, when a goal within is clicked, a modal opens with journaling on that goal where journals can be added to individual goals as an example of how to use app for personal goal tracking. 
  * login / logout / signup / demo login nav 
 4. Home page 
  * Users can create a list of goals.
