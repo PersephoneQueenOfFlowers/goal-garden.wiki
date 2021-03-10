@@ -2,24 +2,24 @@ Goal Garden is a personal goal-setting and tracking app.
  
 1. Hosting on Heroku (02/05/2021)
 2. New account creation, login (02/05/2021)
-    * Users can sign up, log in, and log out  
+ * Users can sign up, log in, and log out  
 3. Landing Page 
  * Hero with blooming flower, graphics, title 
  * modal with sample goals list to which journals can be added to individual goals. 
  * login / logout / signup / demo login nav 
 4. Home page 
-    * Users can create a list of goals.
-    * Current goals are listed as clickable navigation. When goal is clicked, the user navigates to the individual goal show page. 
-    * create new goals (we can add a button to link back to individual goal page or form within both pages)
-    * users can click on a delete button from goal list
-    * header banner with welcome message.  
+ * Users can create a list of goals.
+ * Current goals are listed as clickable navigation. When goal is clicked, the user navigates to the individual goal show page. 
+ * create new goals (we can add a button to link back to individual goal page or form within both pages)
+ * users can click on a delete button from goal list
+ * header banner with welcome message.  
 4. Show page for individual goals
-    * Logged in users can see, destroy, update with journals on individual goals. 
-    * show page includes animated image of goal as represented as botanical.
-    * journalling happens here.
+ * Logged in users can see, destroy, update with journals on individual goals. 
+ * show page includes animated image of goal as represented as botanical.
+ * journalling happens here.
 5. journalling (02/04/2021)
-    * journalling happens on successful or failed steps. 
-    * journalling happens as a list on the individual goal page, and viewable with date next to each entry and add-new form at top / bottom.
+ * journalling happens on successful or failed steps. 
+ * journalling happens as a list on the individual goal page, and viewable with date next to each entry and add-new form at top / bottom.
     * botanical grows and blooms if journalling happens on top; wilts if journaling falls behind. 
 6. Motivational messages portion. 
     * backend random api call to pull a different motivational message each day and display on home page
