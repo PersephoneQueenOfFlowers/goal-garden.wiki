@@ -22,7 +22,6 @@ Goal Garden is a personal goal-setting and tracking app.
  * journalling happens as a list on the individual goal page, and viewable with date next to each entry and add-new form at top / bottom.
  * botanical grows and blooms if journalling happens on top; wilts if journaling falls behind. 
 6. Motivational messages portion. 
- * backend randomly pull a different motivational message and display on goal show page after creation or missed journal.
- * if a day is missed or step is missed, then we have failure-specific message / reminders, otherwise, more broad message. 
+ * backend randomly pull a different motivational message and display on goal show page after creating or missed journal. 
 7. Production README (02/06/2021)
 8. Bonus: Be able to upload content as part of journaling, to show an avatar for each goal, that also withers and blooms according to goal journaling timeliness, email notification of journals missed. 
